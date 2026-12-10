@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Command Center</title>
+<meta name="claude:search" content="A project page from a personal build portfolio about a family command center: a kitchen display and desk dashboard built with AI tools to replace a store-bought family calendar. Plum header with a tablet playing a screen recording, then the problem, the design decisions, what it does, what was hard and what changed. A case study or project write-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, personal: a maker explaining why she built something, in her own words
+   IDEA a case file pinned behind one card on the portfolio shelf
+   PICTURE a tablet in the header playing the real dashboard, private details blurred
+   COLOUR plum header from the portfolio, white body, ink, lime as the one accent
+   TYPE Archivo condensed 800 for titles + Inter for text; LAYOUT header with video, then reading column with side facts */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15111a);--ink:light-dark(#17141c,#f1edf3);--soft:light-dark(#5b5563,#b3abb9);--line:light-dark(#e6e1ea,#2e2735);--card:light-dark(#f7f4f8,#1d1823);--plum:#4a0f35;--plum2:#3a0a29;--lime:#d6f77b;--limeink:#1d2a05;--link:light-dark(#4a0f35,#d6f77b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:80%;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+a{color:inherit}img,video{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--lime);color:var(--limeink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{font-size:14px;padding:5px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--plum);color:#fff}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#f3e6ee;text-decoration:none;font-weight:500;font-size:15px}
+.back:hover{color:#fff;text-decoration:underline}
+.back:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.hero .top{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:12px}
+.hero h1{font-size:clamp(42px,5.6vw,68px);margin-top:12px}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);line-height:1.5;margin:18px 0 0;color:#f3e6ee;max-width:30em}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;margin:28px 0 0;padding:0;list-style:none}
+.facts b{display:block;font:800 clamp(22px,2.2vw,28px)/1.1 Archivo,"Arial Narrow",sans-serif;font-stretch:80%;color:var(--lime)}
+.facts span{font-size:14px;color:#e0c9d7}
+.tab{margin:0}
+.bezel{background:#111;border-radius:26px;padding:12px;box-shadow:0 28px 50px -20px rgba(0,0,0,.6),inset 0 0 0 2px #2b2b2b}
+.bezel video{width:100%;aspect-ratio:1280/890;object-fit:cover;border-radius:14px;background:#efece6}
+.tab figcaption{margin:12px 4px 0;font-size:14px;color:#e0c9d7;text-align:center}
+@media(max-width:820px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; All projects</a>
+    <div class="top">
+      <div>
+        <span class="tag">Runs every day</span>
+        <h1>Family command center</h1>
+        <p class="lede">A personal assistant for my mental load. It lives on a screen in my kitchen and on my laptop, and it tells me what actually needs my attention today.</p>
+        <ul class="facts">
+          <li><b>Several times a day</b><span>how often I check it</span></li>
+          <li><b>Twice daily</b><span>it reads my calendar, inbox and tasks</span></li>
+          <li><b>Saved $300 + $80/yr</b><span>by not buying a Skylight and its subscription</span></li>
+          <li><b>An old Raspberry Pi</b><span>runs the kitchen screen</span></li>
+        </ul>
+      </div>
+      <figure class="tab">
+        <div class="bezel"><video src="cc-demo.mp4" poster="cc-poster.jpg" autoplay muted loop playsinline aria-label="Screen recording of the dashboard: the desk view with today's priorities and brain dump, then the kitchen view with the family week, dinners and a chore chart"></video></div>
+        <figcaption>The real dashboard on my iPad. Names, school details and appointments are blurred.</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<style>
+.story{border-bottom:1px solid var(--line)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.story h2{font-size:clamp(28px,3vw,36px);margin-bottom:12px}
+.story p{margin:0 0 14px;font-size:17px;max-width:36em}
+.story blockquote{margin:0 0 14px;padding:0 0 0 18px;border-left:3px solid var(--lime);font-size:clamp(19px,1.8vw,22px);line-height:1.45;font-weight:500}
+@media(max-width:820px){.story .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band story">
+  <div class="wrap">
+    <div>
+      <h2>The problem</h2>
+      <blockquote>It's like having a billion tabs open in your mind at once.</blockquote>
+      <p>My to-dos were scattered, but it was more than that. Sometimes you forget the tabs are open. Sometimes you remember they're open, but you still need something to document those tabs and organize them, so your brain is free to actually execute them.</p>
+      <p>That might mean forgetting a party was happening, forgetting I needed to get a gift, or forgetting certain groceries. I wanted all of it distilled into one place.</p>
+    </div>
+    <div>
+      <h2>Why I built it instead of buying one</h2>
+      <p>Price was one reason. But a Skylight is only customizable up to a point, and I knew the thing I needed most was the top three things to focus on for the day. If you have just three things to focus on, you realize everything outside of them is noise or nice to have.</p>
+      <p>That's something the Skylight couldn't do.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.dec{background:var(--card);border-bottom:1px solid var(--line)}
+.dec h2{font-size:clamp(28px,3vw,36px);margin-bottom:24px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,2.4vw,28px)}
+.card h3{font-size:23px;margin:0 0 10px}
+.card p{margin:0}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dec">
+  <div class="wrap">
+    <h2>Decisions that shaped it</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Only three priorities</h3>
+        <p>Three frees my brain up to actually do those things, instead of thinking about a billion things. Everything else is still on the list, it just isn't competing for my attention.</p>
+      </article>
+      <article class="card">
+        <h3>It never checks things off for me</h3>
+        <p>When it thinks something looks done, it asks me to confirm. That way it keeps reminding me the task needs to get done, and I actually do it. It's also satisfying to know I completed it myself.</p>
+      </article>
+      <article class="card">
+        <h3>Two views, two jobs</h3>
+        <p>My view on the laptop is for running my day: today's three, today's calendar, who I owe a reply and the brain dump. The kitchen view is for the whole family: the week, dinners, groceries and my daughter's star chart, with a clock big enough to read across the room.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.does{border-bottom:1px solid var(--line)}
+.does .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px)}
+.does h2{font-size:clamp(28px,3vw,36px)}
+.does ul.list{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.does .list li{padding:0 0 12px 28px;border-bottom:1px solid var(--line);position:relative}
+.does .list li:last-child{border-bottom:0}
+.does .list li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 2px var(--plum)}
+.does .list b{display:block}
+.does .list span{color:var(--soft)}
+@media(max-width:820px){.does .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band does">
+  <div class="wrap">
+    <h2>What it does</h2>
+    <ul class="list">
+      <li><b>Brain dump to sorted tasks</b><span>I talk through everything on my mind, and it turns that into tasks in Notion.</span></li>
+      <li><b>A twice-daily refresh</b><span>It reads my calendar, my inbox and my task list, then picks my top three for the day.</span></li>
+      <li><b>Needs you and waiting on</b><span>It flags anyone waiting on a reply from me, and tracks who I'm waiting on.</span></li>
+      <li><b>Read-only inbox</b><span>It reads my email to find what needs me. It never sends anything.</span></li>
+      <li><b>A color-coded family week</b><span>Start an event title with a family member's name and it takes their color.</span></li>
+      <li><b>Dinners, groceries and a star chart</b><span>A week of dinners saved to our dinner calendar, a shared grocery list and a morning and bedtime routine my daughter earns stars on.</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.learn .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.learn h2{font-size:clamp(28px,3vw,36px);margin-bottom:12px}
+.learn p{margin:0 0 14px;font-size:17px;max-width:36em}
+.learn h3{font-size:22px;margin:22px 0 10px}
+@media(max-width:820px){.learn .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band learn">
+  <div class="wrap">
+    <div>
+      <h2>The hardest part</h2>
+      <p>Getting it to display on an older Raspberry Pi was one challenge. The real surprise was figuring out what I actually needed. I had a lot of things I wanted on the dashboard, and the work was distilling that into what I needed, and deciding what belonged on my view versus the kitchen view.</p>
+      <p>I thought I needed all the tabs in my brain. I really only needed what's on the dashboard now.</p>
+    </div>
+    <div>
+      <h2>What's different now</h2>
+      <p>I have a go-to place to check where I'm at in the day. It refreshes twice a day and goes through my email and my calendars, so it works like an assistant. It's kept me way more organized and way more on top of the things I need to do, and it gives me a safety net, knowing I was able to distill the things in my brain into a place where they're not going to get lost in an abyss. Notion gives all of it somewhere to live, organized.</p>
+      <h3>My role</h3>
+      <p>I decided what it needed to do, cut it down to what mattered, and tested it on the real screens. Claude wrote the code from my direction.</p>
+      <h3>Built with</h3>
+      <ul class="chips"><li>Claude</li><li>Notion</li><li>Google Calendar</li><li>Gmail</li><li>Raspberry Pi</li></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--plum2);color:#f3e6ee}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.foot h2{font-size:clamp(28px,3.2vw,40px);color:#fff}
+.foot p{margin:8px 0 0}
+.foot .links{display:flex;flex-wrap:wrap;gap:10px}
+.foot .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;font-weight:500;font-size:15px}
+.foot .links a:first-child{background:var(--lime);color:var(--limeink);border-color:var(--lime)}
+.foot .links a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(max-width:700px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <div>
+      <h2>Want to talk about a role or a project?</h2>
+      <p>lindsaynavesanderson@gmail.com</p>
+    </div>
+    <div class="links"><a href="https://linkedin.com/in/lindsaynavesanderson">Connect on LinkedIn</a><a href="index.html">See more projects</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

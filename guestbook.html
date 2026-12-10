@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Guestbook Studio Build</title>
+<meta name="claude:search" content="A project page from a personal build portfolio about building a live video guestbook product: a tablet app guests record messages on, with payments, automated code delivery and cloud storage. Plum header with a tablet playing the setup walkthrough, then measured results, the hands-on technical work grouped by area, and the testing habits behind it. A case study or project write-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, personal: a maker showing the work behind a live product, plainly
+   IDEA a build log pinned behind the featured product on the portfolio shelf
+   PICTURE a tablet in the header playing the real host setup walkthrough
+   COLOUR plum header from the portfolio, white body, ink, lime as the one accent
+   TYPE Archivo condensed 800 for titles + Inter for text; LAYOUT header with tablet, results row, grouped work, habits */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15111a);--ink:light-dark(#17141c,#f1edf3);--soft:light-dark(#5b5563,#b3abb9);--line:light-dark(#e6e1ea,#2e2735);--card:light-dark(#f7f4f8,#1d1823);--plum:#4a0f35;--plum2:#3a0a29;--lime:#d6f77b;--limeink:#1d2a05}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:80%;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+a{color:inherit}img,video{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--lime);color:var(--limeink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{font-size:14px;padding:5px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--plum);color:#fff}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#f3e6ee;text-decoration:none;font-weight:500;font-size:15px}
+.back:hover{color:#fff;text-decoration:underline}
+.back:focus-visible,.go:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:12px}
+.hero h1{font-size:clamp(42px,5.6vw,68px);margin-top:12px}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);line-height:1.5;margin:18px 0 0;color:#f3e6ee;max-width:32em}
+.go{display:inline-flex;align-items:center;min-height:44px;margin-top:24px;padding:0 20px;border-radius:999px;background:var(--lime);color:var(--limeink);text-decoration:none;font-weight:600}
+.tab{justify-self:center;width:min(100%,340px);margin:0}
+.bezel{background:#111;border-radius:30px;padding:14px;box-shadow:0 28px 50px -20px rgba(0,0,0,.6),inset 0 0 0 2px #2b2b2b}
+.bezel video{width:100%;aspect-ratio:1080/1356;object-fit:cover;border-radius:16px;background:#2a3a4d}
+.tab figcaption{margin:12px 4px 0;font-size:14px;color:#e0c9d7;text-align:center}
+@media(max-width:820px){.hero .top{grid-template-columns:minmax(0,1fr)}.tab{width:min(100%,300px)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; All projects</a>
+    <div class="top">
+      <div>
+        <span class="tag">Live product · taking orders</span>
+        <h1>The Guestbook Studio, behind the build</h1>
+        <p class="lede">The main portfolio page shows what the product does. This page shows the technical work I did myself to get it running, keep it running and prove it worked.</p>
+        <a class="go" href="https://theguestbook.studio">Visit the site</a>
+      </div>
+      <figure class="tab">
+        <div class="bezel"><video src="gb-setup.mp4" poster="gb-poster.jpg" autoplay muted loop playsinline aria-label="The Guestbook Studio host setup, from activation code to Start Event"></video></div>
+        <figcaption>Host setup, start to finish</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<style>
+.nums{background:var(--card);border-bottom:1px solid var(--line)}
+.nums .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.num{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px}
+.num b{display:block;font:800 clamp(28px,3vw,38px)/1.05 Archivo,"Arial Narrow",sans-serif;font-stretch:80%;white-space:nowrap}
+.num p{margin:8px 0 0;color:var(--soft);font-size:15px}
+@media(max-width:900px){.nums .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.nums .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band nums" aria-label="Measured results">
+  <div class="wrap">
+    <div class="grid">
+      <div class="num"><b>588 MB → 67 MB</b><p>one real event's videos, after the compression workflow I set up</p></div>
+      <div class="num"><b>9.5 → 3.2 Mbps</b><p>iPad recording bitrate I measured before and after the fix, which let me retire manual compression</p></div>
+      <div class="num"><b>12 recordings</b><p>pulled straight off a tablet's storage when export failed at a live event</p></div>
+      <div class="num"><b>3 hidden bugs</b><p>found by investigating read-only before letting the AI change anything</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.work .head{max-width:46em;margin-bottom:26px}
+.work h2{font-size:clamp(30px,3.4vw,40px)}
+.work .head p{margin:10px 0 0;color:var(--soft);font-size:17px}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.group{border:1px solid var(--line);border-radius:16px;padding:clamp(20px,2.4vw,28px)}
+.group h3{font-size:24px;margin:0 0 12px}
+.group ul{margin:0;padding:0 0 0 20px}
+.group li{margin:0 0 9px}
+.group li::marker{color:var(--plum)}
+:root[data-theme=dark] .group li::marker{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .group li::marker{color:var(--lime)}}
+@media(max-width:820px){.groups{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work">
+  <div class="wrap">
+    <div class="head">
+      <h2>What I did with my own hands</h2>
+      <p>AI tools wrote most of the code. Everything below I set up, ran, tested or debugged myself, usually from commands Claude gave me, reading the output and deciding what came next.</p>
+    </div>
+    <div class="groups">
+      <article class="group">
+        <h3>Accounts, domain and cloud</h3>
+        <ul>
+          <li>Bought the theguestbook.studio domain and manage its DNS in Cloudflare, including email forwarding.</li>
+          <li>Created the Cloudflare storage bucket with two separate access keys: one that can only upload, and one that can only read that bucket.</li>
+          <li>Deployed and edited the upload server in Cloudflare's dashboard, raised its upload size limit and moved to the paid plan to get past a 100 MB cap.</li>
+          <li>Connected gallery.theguestbook.studio to the upload server and deployed one-year expiry on hosted guestbook links.</li>
+          <li>Made the GitHub repository private, created access tokens and copied the code onto my Mac.</li>
+        </ul>
+      </article>
+      <article class="group">
+        <h3>Payments, email and data</h3>
+        <ul>
+          <li>Opened and verified the Stripe account, built the products, prices, payment links and coupons, and pointed the website's buy buttons at them.</li>
+          <li>Set up the webhook that tells the app a sale happened, and entered every key and secret through the builder's secure form.</li>
+          <li>Opened Resend, verified the sending domain through DNS, confirmed my main email records were untouched, and created a key that can only send.</li>
+          <li>Ran SQL queries in the database to check and correct activation code records.</li>
+        </ul>
+      </article>
+      <article class="group">
+        <h3>On my Mac, in the terminal</h3>
+        <ul>
+          <li>Installed Homebrew and fixed my shell setup when it landed somewhere other than expected.</li>
+          <li>Installed ffmpeg, set up the compression script and ran it on real events.</li>
+          <li>Installed rclone by direct download when Homebrew wouldn't work on my macOS version, then used it to list, download and read event files from cloud storage.</li>
+          <li>Measured real recording bitrates on iPad and Android with ffprobe, before and after the fix.</li>
+          <li>Tested the upload server and gallery domain with curl, working around my Mac's older security library.</li>
+          <li>Searched the code with grep to check whether the AI builder had really made the changes it described.</li>
+        </ul>
+      </article>
+      <article class="group">
+        <h3>Testing and rescue</h3>
+        <ul>
+          <li>When export failed at a live event, used Safari's Web Inspector to run scripts inside the running app and pulled 12 recordings off the iPad.</li>
+          <li>Confirmed a 135.9 MB video uploaded after it had failed every time before.</li>
+          <li>Bought a code with a 100% off coupon, got the email and unlocked the app on a real iPad.</li>
+          <li>Tested a 216-hour recording window for a multi-day event.</li>
+          <li>Caught that I was in the wrong project, and pointed at the wrong database, before any change ran.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.habits{background:var(--card);border-block:1px solid var(--line)}
+.habits h2{font-size:clamp(28px,3vw,36px)}
+.habits .head p{margin:10px 0 26px;color:var(--soft);font-size:17px;max-width:46em}
+.dgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.habit{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.2vw,24px)}
+.habit h3{font-size:21px;margin-bottom:6px}
+.habit p{margin:0;color:var(--soft)}
+@media(max-width:900px){.dgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band habits">
+  <div class="wrap">
+    <div class="head">
+      <h2>Technical calls I made</h2>
+      <p>The AI proposed options. These were my decisions.</p>
+    </div>
+    <div class="dgrid">
+      <div class="habit"><h3>Start over, clean</h3><p>I scrapped the first build and restarted in a fresh project, built and verified in stages.</p></div>
+      <div class="habit"><h3>Smaller files at the source</h3><p>I chose to have the recorder produce smaller files instead of compressing them on a server, then compared the new footage against what clients had already received before approving it.</p></div>
+      <div class="habit"><h3>One change at a time</h3><p>I had the bitrate change split into two separate builds, so any problem could be traced to one or the other.</p></div>
+      <div class="habit"><h3>Protect the recordings</h3><p>When something went wrong at a live event, I kept recording and held off on exporting until afterward, rather than risk losing what guests had already left.</p></div>
+      <div class="habit"><h3>Investigate before changing</h3><p>I have the AI investigate in read-only mode before it touches anything, and I don't accept "fixed" until I've checked the real output. That's how an export memory crash, an Android download bug and a save that had been silently failing since June got found.</p></div>
+      <div class="habit"><h3>Two release devices</h3><p>Every change to recording, export or upload has to pass on an 8th-generation iPad and an Android tablet before it ships.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.stack .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(18px,3vw,40px);align-items:start}
+.stack h2{font-size:clamp(28px,3vw,36px)}
+@media(max-width:820px){.stack .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band stack">
+  <div class="wrap">
+    <h2>Built with</h2>
+    <ul class="chips"><li>Lovable</li><li>Claude</li><li>Supabase</li><li>Stripe</li><li>Resend</li><li>Cloudflare R2</li><li>Cloudflare Workers</li><li>Cloudflare DNS</li><li>Canva Sites</li><li>GitHub</li><li>Homebrew</li><li>ffmpeg</li><li>rclone</li><li>Safari Web Inspector</li></ul>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--plum2);color:#f3e6ee}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.foot h2{font-size:clamp(28px,3.2vw,40px);color:#fff}
+.foot p{margin:8px 0 0}
+.foot .links{display:flex;flex-wrap:wrap;gap:10px}
+.foot .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;font-weight:500;font-size:15px}
+.foot .links a:first-child{background:var(--lime);color:var(--limeink);border-color:var(--lime)}
+.foot .links a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(max-width:700px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <div>
+      <h2>Want to talk about a role or a project?</h2>
+      <p>lindsaynavesanderson@gmail.com</p>
+    </div>
+    <div class="links"><a href="https://linkedin.com/in/lindsaynavesanderson">Connect on LinkedIn</a><a href="index.html">See more projects</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

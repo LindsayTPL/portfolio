@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manager Enablement Course</title>
+<meta name="claude:search" content="A project page from a personal build portfolio about a self-paced e-learning course for HR leaders on handling parental leave consistently, built in Articulate Rise. Plum header with the course's video title card, then counts of lessons and activities, screens from inside the course, what it teaches and how it was built. A case study or project write-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, personal: a maker showing a course she designed, plainly
+   IDEA a case file pinned behind one card on the portfolio shelf
+   PICTURE the course's own video title card in the header, then real screens from inside it
+   COLOUR plum header from the portfolio, white body, ink, lime as the one accent
+   TYPE Archivo condensed 800 for titles + Inter for text; LAYOUT header with title card, counts, screens, syllabus, method */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15111a);--ink:light-dark(#17141c,#f1edf3);--soft:light-dark(#5b5563,#b3abb9);--line:light-dark(#e6e1ea,#2e2735);--card:light-dark(#f7f4f8,#1d1823);--plum:#4a0f35;--plum2:#3a0a29;--lime:#d6f77b;--limeink:#1d2a05}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:80%;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+a{color:inherit}img{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--lime);color:var(--limeink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{font-size:14px;padding:5px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--plum);color:#fff}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#f3e6ee;text-decoration:none;font-weight:500;font-size:15px}
+.back:hover{color:#fff;text-decoration:underline}
+.back:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.hero .top{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:12px}
+.hero h1{font-size:clamp(40px,5.2vw,64px);margin-top:12px}
+.hero .sub{margin:10px 0 0;font-size:17px;color:#e0c9d7}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);line-height:1.5;margin:18px 0 0;color:#f3e6ee;max-width:32em}
+.shot{margin:0}
+.shot img{width:100%;border-radius:14px;box-shadow:0 28px 50px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.1)}
+.shot figcaption{margin:12px 4px 0;font-size:14px;color:#e0c9d7;text-align:center}
+@media(max-width:820px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; All projects</a>
+    <div class="top">
+      <div>
+        <span class="tag">HRCI approved for recertification credit</span>
+        <h1>The Manager Is the Policy</h1>
+        <p class="sub">The HR Leader's Role in Closing the Execution Gap Between Policy and Practice</p>
+        <p class="lede">A course for experienced HR leaders about what actually happens when a people manager receives a parental leave disclosure, and how to build the standards that make every leave consistent, defensible and handled with care.</p>
+      </div>
+      <figure class="shot">
+        <img src="course/course-intro.jpg" alt="The course's video title card: The Manager Is the Policy, presented by Lindsay Anderson, Founder of The Protected Leave" width="1000" height="595">
+        <figcaption>The course opens with a video introduction</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<style>
+.nums{background:var(--card);border-bottom:1px solid var(--line)}
+.nums .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.num{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px}
+.num b{display:block;font:800 clamp(30px,3.2vw,42px)/1.05 Archivo,"Arial Narrow",sans-serif;font-stretch:80%}
+.num p{margin:8px 0 0;color:var(--soft);font-size:15px}
+@media(max-width:900px){.nums .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band nums" aria-label="What's in the course">
+  <div class="wrap">
+    <div class="grid">
+      <div class="num"><b>12</b><p>lessons, from the first disclosure conversation to a prioritized action plan</p></div>
+      <div class="num"><b>60</b><p>interactive blocks, including tabbed scenarios and flashcards</p></div>
+      <div class="num"><b>24</b><p>knowledge checks, plus a final quiz</p></div>
+      <div class="num"><b>10</b><p>video and audio segments</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.inside .head{max-width:46em;margin-bottom:26px}
+.inside h2{font-size:clamp(30px,3.4vw,40px)}
+.inside .head p{margin:10px 0 0;color:var(--soft);font-size:17px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.gal figure{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.gal .img{background:#f4f2ef;border-bottom:1px solid var(--line);max-height:440px;overflow:hidden}
+.gal img{width:100%}
+.gal figcaption{padding:16px 20px 20px}
+.gal figcaption b{display:block;font-size:17px}
+.gal figcaption span{color:var(--soft);font-size:15px}
+@media(max-width:760px){.gal{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band inside">
+  <div class="wrap">
+    <div class="head">
+      <h2>Inside the course</h2>
+      <p>Screens from the published course.</p>
+    </div>
+    <div class="gal">
+      <figure><div class="img"><img src="course/course-scenario.jpg" alt="Tabbed scenario comparing how two managers, Sarah and Maya, handle parental leave" width="1000" height="1104" loading="lazy"></div><figcaption><b>Scenarios, not lectures</b><span>Two managers, Sarah and Maya, carry the course. Learners compare how each handles a disclosure and see why the difference is a structural problem, not a people problem.</span></figcaption></figure>
+      <figure><div class="img"><img src="course/course-assessment.jpg" alt="The Execution Gap Self-Assessment start screen" width="1000" height="1109" loading="lazy"></div><figcaption><b>A self-assessment that becomes a gap map</b><span>Learners rate their own organization at each stage of the leave lifecycle, and their answers turn into a visual map of where standards are missing.</span></figcaption></figure>
+      <figure><div class="img"><img src="course/course-check.jpg" alt="A true or false knowledge check about variation in parental leave handling" width="1000" height="977" loading="lazy"></div><figcaption><b>Checks that teach the point</b><span>Knowledge checks reinforce the core idea: a process belongs to an individual person, while a standard belongs to the organization.</span></figcaption></figure>
+      <figure><div class="img"><img src="course/course-guide.jpg" alt="The leave-behind guide's first page" width="588" height="650" loading="lazy"></div><figcaption><b>A guide to keep</b><span>Learners leave with a build guide for each standard and metrics to show whether it's working.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.teach{background:var(--card);border-block:1px solid var(--line)}
+.teach .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px)}
+.teach h2{font-size:clamp(28px,3vw,36px)}
+.steps{list-style:none;margin:0;padding:0;border-left:3px solid var(--plum);counter-reset:s}
+.steps li{position:relative;padding:0 0 16px 26px;counter-increment:s}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:counter(s);position:absolute;left:-15px;top:0;width:27px;height:27px;border-radius:50%;background:var(--lime);color:var(--limeink);border:3px solid var(--plum);font:700 13px/21px Inter,sans-serif;text-align:center}
+.steps b{display:block;font-size:17px}
+.steps span{color:var(--soft)}
+@media(max-width:820px){.teach .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band teach">
+  <div class="wrap">
+    <h2>What it teaches</h2>
+    <ol class="steps">
+      <li><b>The hidden execution gap</b><span>Why parental leave breaks down even with a good policy.</span></li>
+      <li><b>Policy gap or manager infrastructure gap</b><span>How to tell which problem an organization actually has.</span></li>
+      <li><b>Mapping the organization</b><span>A five-stage self-assessment of the leave lifecycle.</span></li>
+      <li><b>Four execution standards</b><span>Disclosure response, handoff planning, re-entry conversations and post-return documentation.</span></li>
+      <li><b>Driving adoption</b><span>How to introduce standards to people managers so they actually use them.</span></li>
+      <li><b>From gaps to action</b><span>Prioritizing what to fix first and making the case to leadership.</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.made .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.made h2{font-size:clamp(28px,3vw,36px);margin-bottom:12px}
+.made p{margin:0 0 14px;font-size:17px;max-width:36em}
+@media(max-width:820px){.made .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band made">
+  <div class="wrap">
+    <div>
+      <h2>How I built it</h2>
+      <p>I designed the curriculum and the storyline and structured all 12 lessons. I recorded the voiceovers myself and produced some of the audio with ElevenLabs Studio.</p>
+      <p>I used Rise's built-in AI to draft most of the text, interactions and knowledge checks inside each lesson, 213 of its 228 content blocks, working from that design.</p>
+    </div>
+    <div>
+      <h2>Built with</h2>
+      <ul class="chips"><li>Articulate Rise</li><li>Rise AI Assistant</li><li>ElevenLabs Studio</li></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--plum2);color:#f3e6ee}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.foot h2{font-size:clamp(28px,3.2vw,40px);color:#fff}
+.foot p{margin:8px 0 0}
+.foot .links{display:flex;flex-wrap:wrap;gap:10px}
+.foot .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;font-weight:500;font-size:15px}
+.foot .links a:first-child{background:var(--lime);color:var(--limeink);border-color:var(--lime)}
+.foot .links a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(max-width:700px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <div>
+      <h2>Want to talk about a role or a project?</h2>
+      <p>lindsaynavesanderson@gmail.com</p>
+    </div>
+    <div class="links"><a href="https://linkedin.com/in/lindsaynavesanderson">Connect on LinkedIn</a><a href="index.html">See more projects</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

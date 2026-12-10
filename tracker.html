@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Federal Opportunity Tracker</title>
+<meta name="claude:search" content="A project page from a personal build portfolio about an automated tracker that pulls federal contracting opportunities from SAM.gov every day, filters and scores them, and emails a digest. Plum header with a funnel showing how thousands of postings narrow to a short list, then a sample of top-scored rows, the problem, how it works and what changed. A case study or project write-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, personal: a maker explaining why she built something, in her own words
+   IDEA a case file pinned behind one card on the portfolio shelf
+   PICTURE a funnel from 1,762 postings down to 35, drawn from the tracker's own data
+   COLOUR plum header from the portfolio, white body, ink, lime as the one accent
+   TYPE Archivo condensed 800 for titles + Inter for text; LAYOUT header with funnel, then sample rows, story, steps */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15111a);--ink:light-dark(#17141c,#f1edf3);--soft:light-dark(#5b5563,#b3abb9);--line:light-dark(#e6e1ea,#2e2735);--card:light-dark(#f7f4f8,#1d1823);--plum:#4a0f35;--plum2:#3a0a29;--lime:#d6f77b;--limeink:#1d2a05}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:80%;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--lime);color:var(--limeink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{font-size:14px;padding:5px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--plum);color:#fff}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#f3e6ee;text-decoration:none;font-weight:500;font-size:15px}
+.back:hover{color:#fff;text-decoration:underline}
+.back:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.hero .top{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:12px}
+.hero h1{font-size:clamp(42px,5.6vw,68px);margin-top:12px}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);line-height:1.5;margin:18px 0 0;color:#f3e6ee;max-width:30em}
+.funnel{background:var(--plum2);border-radius:22px;padding:clamp(20px,2.6vw,32px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.funnel h2{font-size:22px;color:#fff;margin-bottom:4px}
+.funnel .sub{margin:0 0 20px;font-size:14px;color:#e0c9d7}
+.row{margin:0 0 16px}
+.row:last-child{margin:0}
+.bar{display:flex;align-items:center;gap:12px;font:800 26px/1 Archivo,"Arial Narrow",sans-serif;font-stretch:80%;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fill{height:40px;min-width:8px;border-radius:8px;background:rgba(255,255,255,.22)}
+.row.mid .fill{background:rgba(214,247,123,.55)}
+.row.end .fill{background:var(--lime)}
+.row.end .bar b{color:var(--lime)}
+.row p{margin:6px 0 0;font-size:14px;color:#f3e6ee}
+@media(max-width:820px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; All projects</a>
+    <div class="top">
+      <div>
+        <span class="tag">Built for my consulting firm</span>
+        <h1>Federal opportunity tracker</h1>
+        <p class="lede">Instead of me searching for federal contracts, the opportunities come to me, already sorted and scored, so I can make sense of them without reading every solicitation.</p>
+      </div>
+      <figure class="funnel" style="margin:0" aria-label="Funnel from 1,762 postings to 173 strong fits to 35 the firm could bid on directly">
+        <h2>Its first 13 weeks</h2>
+        <p class="sub">August 8 to November 6, 2026, from the tracker's own sheet</p>
+        <div class="row"><div class="bar"><span class="fill" style="width:calc(100% - 80px)"></span><b>1,762</b></div><p>SAM.gov postings pulled and scored automatically</p></div>
+        <div class="row mid"><div class="bar"><span class="fill" style="width:calc((100% - 80px) * .098)"></span><b>173</b></div><p>scored as a strong fit, the top 10%</p></div>
+        <div class="row end"><div class="bar"><span class="fill" style="width:calc((100% - 80px) * .02)"></span><b>35</b></div><p>strong fits my firm could bid on directly, 18 of them set aside for women-owned businesses</p></div>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<style>
+.story{border-bottom:1px solid var(--line)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.story h2{font-size:clamp(28px,3vw,36px);margin-bottom:12px}
+.story p{margin:0 0 14px;font-size:17px;max-width:36em}
+.story blockquote{margin:0 0 14px;padding:0 0 0 18px;border-left:3px solid var(--lime);font-size:clamp(19px,1.8vw,22px);line-height:1.45;font-weight:500}
+@media(max-width:820px){.story .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band story">
+  <div class="wrap">
+    <div>
+      <h2>The problem</h2>
+      <blockquote>It could take me a day just to go through one code's entries. So I didn't do it at all.</blockquote>
+      <p>Finding federal opportunities took a long time. Tracking them down by industry code was hard, and searching the database for certain keywords was hard too.</p>
+    </div>
+    <div>
+      <h2>What changed</h2>
+      <p>The opportunities come to me instead of me having to search. Each one arrives with a score, which helps me make sense of it without reading the entire solicitation.</p>
+      <p>Every posting is also labeled by whether my firm can bid on it directly, can only join as a subcontractor, needs a closer look, or isn't eligible at all.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.sample{background:var(--card);border-bottom:1px solid var(--line)}
+.sample h2{font-size:clamp(28px,3vw,36px)}
+.sample .note{margin:8px 0 22px;color:var(--soft)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;font-weight:600;color:var(--soft)}
+tr:last-child td{border-bottom:0}
+td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+td .pill{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.pill.ok{background:var(--lime);color:var(--limeink)}
+.pill.rv{background:var(--card);border:1px solid var(--line);color:var(--soft)}
+.pill.sub{background:light-dark(#f1e3ec,#3a2433);color:light-dark(#4a0f35,#f3d6e6)}
+td .ag{display:block;color:var(--soft);font-size:13px}
+</style>
+<section class="band sample">
+  <div class="wrap">
+    <h2>What the top of the list looks like</h2>
+    <p class="note">Real rows from the tracker, highest scores first. Federal postings are public.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Opportunity</th><th>Set-aside</th><th>Can my firm bid?</th><th style="text-align:right">Score</th></tr></thead>
+        <tbody>
+          <tr><td>PRATUS Platform Training and Implementation<span class="ag">Department of Agriculture</span></td><td>Women-owned</td><td><span class="pill ok">Eligible</span></td><td class="n">65</td></tr>
+          <tr><td>EDCOM ITSS Presolicitation<span class="ag">Department of Defense</span></td><td>Women-owned</td><td><span class="pill ok">Eligible</span></td><td class="n">65</td></tr>
+          <tr><td>EOS Web-Based Training<span class="ag">Department of Defense</span></td><td>Women-owned</td><td><span class="pill ok">Eligible</span></td><td class="n">55</td></tr>
+          <tr><td>2030 Decennial Program Management<span class="ag">Department of Commerce</span></td><td>Small business</td><td><span class="pill ok">Eligible</span></td><td class="n">55</td></tr>
+          <tr><td>MCC Software Development Recompete<span class="ag">Millennium Challenge Corporation</span></td><td>None</td><td><span class="pill rv">Review</span></td><td class="n">55</td></tr>
+          <tr><td>Financial Management Software and Support Services<span class="ag">Department of Commerce</span></td><td>Not listed</td><td><span class="pill sub">Subcontract only</span></td><td class="n">55</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{border-bottom:1px solid var(--line)}
+.how .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px)}
+.how h2{font-size:clamp(28px,3vw,36px)}
+.steps{list-style:none;margin:0;padding:0;border-left:3px solid var(--plum);counter-reset:s}
+.steps li{position:relative;padding:0 0 18px 26px;counter-increment:s}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:counter(s);position:absolute;left:-15px;top:0;width:27px;height:27px;border-radius:50%;background:var(--lime);color:var(--limeink);border:3px solid var(--plum);font:700 13px/21px Inter,sans-serif;text-align:center}
+.steps b{display:block;font-size:17px}
+.steps span{color:var(--soft)}
+.role h3{font-size:22px;margin:26px 0 8px}
+.role p{margin:0 0 14px}
+@media(max-width:820px){.how .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how">
+  <div class="wrap">
+    <div class="role">
+      <h2>How it works</h2>
+      <h3>My role</h3>
+      <p>I designed the filters and the scoring, connected the SAM.gov API, set up the Google Sheet it writes to, and I run it. Claude wrote the code from my direction.</p>
+      <h3>Built with</h3>
+      <ul class="chips"><li>Claude</li><li>Python</li><li>GitHub Actions</li><li>Google Sheets</li><li>SAM.gov API</li></ul>
+    </div>
+    <ol class="steps">
+      <li><b>Pull</b><span>Every day it checks SAM.gov for new postings.</span></li>
+      <li><b>Filter</b><span>It keeps the ones that match my firm's industry codes and keywords.</span></li>
+      <li><b>Score</b><span>It gives each one a fit score, so the strongest rise to the top.</span></li>
+      <li><b>Check eligibility</b><span>It reads the set-aside and labels whether my firm can bid directly, can only subcontract, needs review or is ineligible.</span></li>
+      <li><b>Deliver</b><span>It writes everything to a Google Sheet with a countdown to each deadline, and emails me a digest.</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--plum2);color:#f3e6ee}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.foot h2{font-size:clamp(28px,3.2vw,40px);color:#fff}
+.foot p{margin:8px 0 0}
+.foot .links{display:flex;flex-wrap:wrap;gap:10px}
+.foot .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;font-weight:500;font-size:15px}
+.foot .links a:first-child{background:var(--lime);color:var(--limeink);border-color:var(--lime)}
+.foot .links a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(max-width:700px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <div>
+      <h2>Want to talk about a role or a project?</h2>
+      <p>lindsaynavesanderson@gmail.com</p>
+    </div>
+    <div class="links"><a href="https://linkedin.com/in/lindsaynavesanderson">Connect on LinkedIn</a><a href="index.html">See more projects</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

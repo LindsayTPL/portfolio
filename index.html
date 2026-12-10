@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lindsay Anderson Builds</title>
+<meta name="claude:search" content="A personal portfolio of things designed and built with AI tools: a live video guestbook product, a party game, an automated federal opportunity tracker, an AI prompt library, e-learning courses and an HR prototype. Deep plum header with a tablet playing a product walkthrough, then project sections with tool chips and short write-ups. A maker portfolio or project showcase.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, personal: a maker showing real work, warm and plain
+   IDEA a builder's shelf of shipped things, each labelled with what it does and what the AI did
+   PICTURE a tablet in the header playing the real Guestbook Studio setup walkthrough
+   COLOUR plum ground for the header (from her brand), white body, ink, lime as the one accent
+   TYPE Archivo condensed 800 for titles + Inter for text
+   LAYOUT laptop: name and intro left, tablet right; phone: name, tablet, links */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15111a);--ink:light-dark(#17141c,#f1edf3);--soft:light-dark(#5b5563,#b3abb9);--line:light-dark(#e6e1ea,#2e2735);--card:light-dark(#f7f4f8,#1d1823);--plum:#4a0f35;--plum2:#3a0a29;--lime:#d6f77b;--limeink:#1d2a05}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:80%;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--plum);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,76px);margin-top:4px}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);line-height:1.5;max-width:34em;margin:22px 0 0;color:#f3e6ee}
+.hero .lede strong{color:var(--lime);font-weight:600}
+.hero .lede.first{font-size:clamp(22px,2.2vw,27px);line-height:1.35;color:#fff;font-weight:500}
+.hero .lede.first+.lede{margin-top:14px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;font-weight:500;font-size:15px}
+.links a:first-child{background:var(--lime);color:var(--limeink);border-color:var(--lime)}
+.links a:hover{border-color:#fff}
+.links a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.contact{margin-top:18px;font-size:14px;color:#e0c9d7}
+.tab{justify-self:center;width:min(100%,380px)}
+.bezel{background:#111;border-radius:30px;padding:14px;box-shadow:0 28px 50px -20px rgba(0,0,0,.6),inset 0 0 0 2px #2b2b2b}
+.bezel video{width:100%;aspect-ratio:1080/1356;object-fit:cover;border-radius:16px;background:#2a3a4d}
+.tab p{margin:12px 4px 0;font-size:14px;color:#e0c9d7;text-align:center}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.tab{width:min(100%,320px)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Lindsay Naves Anderson</h1>
+      <p class="lede first">I turn a problem into an idea, and that idea into something that works.</p>
+      <p class="lede">I start with what I can see, then work to understand what I can't. Before I build, I walk through every stage of the product's life in my head: what each stage needs, what could go wrong, and how to solve it. I lean on my background as a scientist to bring a method to it. <strong>Then I design the system, direct the AI that builds it, and test until it actually works.</strong> I also help other people put AI to work in their own jobs.</p>
+      <div class="links">
+        <a href="https://theguestbook.studio">The Guestbook Studio</a>
+        <a href="https://theprotectedleave.com">The Protected Leave</a>
+        <a href="https://linkedin.com/in/lindsaynavesanderson">LinkedIn</a>
+      </div>
+      <p class="contact">lindsaynavesanderson@gmail.com · Bowie, MD</p>
+    </div>
+    <figure class="tab" style="margin:0">
+      <div class="bezel"><video src="gb-setup.mp4" poster="gb-poster.jpg" autoplay muted loop playsinline aria-label="The Guestbook Studio host setup, from activation code to Start Event"></video></div>
+      <p>Host setup in The Guestbook Studio, start to finish</p>
+    </figure>
+  </div>
+</header>
+
+<style>
+.runs{border-bottom:1px solid var(--line)}
+.runs .top{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(18px,3vw,40px);align-items:end;margin-bottom:26px}
+.runs h2{font-size:clamp(30px,3.4vw,40px)}
+.runs .top p{margin:0;color:var(--soft);font-size:17px}
+.uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px}
+.use{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--card)}
+.use h3{font-size:22px;margin:0 0 8px}
+.use p{margin:0}
+@media(max-width:760px){.runs .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band runs" id="ai-at-work">
+  <div class="wrap">
+    <div class="top">
+      <h2>How AI runs my work</h2>
+      <p>Building products is half of it. The other half is how I plan, track, research and decide every day, with AI doing the repetitive parts and me checking what matters.</p>
+    </div>
+    <div class="uses">
+      <div class="use"><h3>Planning</h3><p>A dashboard I built reads my calendar, inbox and Notion twice a day and picks my top three priorities. I check it on the kitchen screen or in the refresh summaries.</p></div>
+      <div class="use"><h3>Pipeline and decisions</h3><p>Every job, contract and partnership lead gets an AI-assisted fit assessment against my full work history. Tailored versions are trimmed from one master document, and nothing is added or cut without my sign-off.</p></div>
+      <div class="use"><h3>Business development</h3><p>A daily automated digest of federal opportunities, plus a prospect list of 150 HR leaders built with an AI prospecting tool.</p></div>
+      <div class="use"><h3>Synthesis</h3><p>I used AI to analyze seven years of my own performance reviews and find the strengths other people saw consistently. That analysis shaped the focus of my consulting practice.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{border-bottom:1px solid var(--line)}
+.how .wrap{display:grid;grid-template-columns:minmax(0,.8fr) repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);align-items:start}
+.how h2{font-size:clamp(28px,3vw,36px)}
+.rule h3{font-size:22px;margin-bottom:6px}
+.rule p{margin:0;color:var(--soft)}
+@media(max-width:900px){.how .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.how h2{grid-column:1/-1}}
+@media(max-width:560px){.how .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how">
+  <div class="wrap">
+    <h2>How I build</h2>
+    <div class="rule"><h3>Start with real people</h3><p>Every build here started with someone who needed something, like a host who couldn't play her own party game.</p></div>
+    <div class="rule"><h3>Never trust "fixed"</h3><p>I don't accept an AI's claim that something works until I've checked the actual output or code.</p></div>
+    <div class="rule"><h3>Test on the weakest device</h3><p>If it works on an old iPad with 3 GB of memory, it works for the customer.</p></div>
+  </div>
+</section>
+
+<style>
+.feat .head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;margin-bottom:28px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--lime);color:var(--limeink)}
+.tag.quiet{background:var(--card);color:var(--soft);border:1px solid var(--line)}
+.feat h2{font-size:clamp(36px,4.6vw,52px);margin-top:10px}
+.feat .one{font-size:clamp(18px,1.7vw,21px);max-width:38em;margin:14px 0 0}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--plum);color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}
+.go:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.go.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px)}
+.route{list-style:none;margin:0;padding:0;border-left:3px solid var(--plum);counter-reset:s}
+.route li{position:relative;padding:0 0 18px 26px;counter-increment:s}
+.route li::before{content:counter(s);position:absolute;left:-15px;top:0;width:27px;height:27px;border-radius:50%;background:var(--bg);border:3px solid var(--plum);font:700 13px/21px Inter,sans-serif;text-align:center}
+.route li.auto::before{background:var(--lime);color:var(--limeink)}
+.route b{display:block;font-size:17px}
+.route span{color:var(--soft);font-size:15px}
+.route i{font-style:normal;font-size:12px;font-weight:600;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--soft);white-space:nowrap}
+.route li.auto i{background:var(--lime);border-color:var(--lime);color:var(--limeink)}
+.side h3{font-size:24px;margin:0 0 8px}
+.side p{margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.chips li{font-size:14px;padding:5px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}.feat .head{grid-template-columns:minmax(0,1fr)}.feat .head .btns{justify-self:start}}
+</style>
+<section class="band feat" id="guestbook">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="tag">Live product · taking orders</span>
+        <h2>The Guestbook Studio</h2>
+        <p class="one">An app that turns a tablet the host already owns into a self-serve video guestbook. Guests record short messages, nobody has to run it, and the host gets a shareable digital guestbook afterward.</p>
+      </div>
+      <div class="btns"><a class="go" href="guestbook.html">See the hands-on build</a><a class="go ghost" href="https://theguestbook.studio">Visit the site</a></div>
+    </div>
+    <div class="cols">
+      <div>
+        <h3 style="font-size:24px;margin:0 0 18px">Purchase to keepsake, with no step that needs me</h3>
+        <ol class="route">
+          <li><b>Buy</b><span>Customer pays on the website.</span><i>Customer</i></li>
+          <li class="auto"><b>Code delivered</b><span>Payment triggers an activation code, emailed automatically.</span><i>Automated</i></li>
+          <li class="auto"><b>Activate</b><span>Host enters the code on the tablet and the app checks it.</span><i>Automated</i></li>
+          <li><b>Set up in about five minutes</b><span>Theme, prompt, 30 or 60 second limit, and a PIN for host controls.</span><i>Customer</i></li>
+          <li class="auto"><b>Guests record</b><span>Countdown, record, thank-you screen. Saves on the tablet first, so no Wi-Fi is needed.</span><i>Automated</i></li>
+          <li><b>Upload</b><span>After the event, the host sends every video to cloud storage.</span><i>Customer</i></li>
+          <li class="auto"><b>Build and share the guestbook</b><span>A portal pulls in every video, and the host publishes a page that stays live for a year.</span><i>Automated</i></li>
+        </ol>
+        <p style="color:var(--soft);margin:6px 0 0">Code delivery, video processing and gallery building were all manual through the summer. They're automated now, and video prep that took about 2 hours of manual compression now takes under 30 seconds.</p>
+      </div>
+      <div class="side">
+        <h3>Where it came from</h3>
+        <p>I built a custom recording app for a friend's 40th birthday. Guests left 76 video messages, and an event planner at the party said people would pay for it. That became the business.</p>
+        <h3>The hardest problem</h3>
+        <p>Recording worked early. Getting hundreds of megabytes of video off a low-memory iPad did not, and the AI builder kept reporting fixes that hadn't worked. I changed how I worked. I had Claude read the real code to find root causes, stopped accepting "fixed" until I checked the downloaded file, and moved delivery to the cloud so the tablet no longer packages everything itself.</p>
+        <h3>My role</h3>
+        <p>I own the product, the decisions, the brand and the testing. AI tools wrote most of the code from my direction. I set up, ran and debugged the rest myself: cloud storage, payments, email, the database and my own terminal tools. I run sales, support and on-site setups.</p>
+        <h3>Built with</h3>
+        <ul class="chips"><li>Lovable</li><li>Claude</li><li>Supabase</li><li>Stripe</li><li>Resend</li><li>Cloudflare R2</li><li>Cloudflare Workers</li><li>Cloudflare DNS</li><li>Canva Sites</li><li>GitHub</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.more{background:var(--card);border-top:1px solid var(--line)}
+.more>.wrap>h2{font-size:clamp(30px,3.4vw,40px);margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.proj{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column}
+.proj h3{font-size:clamp(24px,2.4vw,30px);margin:10px 0 10px}
+.proj p{margin:0 0 14px}
+.proj .what{color:var(--soft);font-size:15px}
+.proj .chips{margin:auto 0 0;padding-top:6px}
+.proj .chips li{background:var(--card)}
+.proj a.small{font-weight:600;color:var(--plum)}
+:root[data-theme=dark] .proj a.small{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .proj a.small{color:var(--lime)}}
+.proj.wide{grid-column:1/-1}
+.proj.wide .twocol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+.proj a.more-link{display:inline-flex;align-items:center;min-height:44px;margin:0 0 10px;padding:0 18px;border-radius:999px;background:var(--plum);color:#fff;text-decoration:none;font-weight:600;align-self:flex-start}
+.proj a.more-link:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+@media(max-width:720px){.proj.wide .twocol{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band more">
+  <div class="wrap">
+    <h2>More things I've built</h2>
+    <div class="grid">
+      <article class="proj wide">
+        <span><span class="tag">Runs every day</span></span>
+        <h3>Family command center</h3>
+        <div class="twocol">
+          <p>A kitchen display I built instead of buying a $300 Skylight and its $80-a-year subscription. It shows a color-coded calendar for each person in the family, a dinner plan, a grocery list and a routine chart with stars for my daughter. I reflashed an old Raspberry Pi to run it on a screen in the kitchen.</p>
+          <p>The part that matters most is the brain dump. I talk through everything on my mind, and it turns that into sorted tasks in Notion. Twice a day it reads my calendar, my inbox (read-only) and my task list, flags anyone waiting on a reply and picks my top three priorities. It never checks anything off for me.</p>
+        </div>
+        <a class="more-link" href="command-center.html">Watch it and see why I built it</a>
+        <ul class="chips"><li>Claude</li><li>Notion</li><li>Google Calendar</li><li>Gmail</li><li>Raspberry Pi</li></ul>
+      </article>
+      <article class="proj">
+        <span><span class="tag">Played live</span></span>
+        <h3>The Traitors: Sleepover Edition</h3>
+        <p>A one-phone version of the reality show game for a friend's birthday sleepover. The friend who planned to host only did it because she thought she couldn't play, so I designed it with no host at all. The phone hands out secret roles, runs private night picks and show-style roundtable votes, and tells whoever holds it what to read aloud.</p>
+        <p class="what">The guest of honor hates the show's physical challenges, so I swapped them for secret social missions, like getting someone to say "castle" without noticing. Ten of us played it in one evening and loved it.</p>
+        <a class="more-link" href="traitors.html">Watch it play</a>
+        <ul class="chips"><li>Claude</li><li>Netlify</li></ul>
+      </article>
+      <article class="proj">
+        <span><span class="tag">Automated</span></span>
+        <h3>Federal opportunity tracker</h3>
+        <p>An automated pipeline for my consulting firm that checks SAM.gov every day, filters opportunities by our industry codes and keywords, scores them, writes them to a Google Sheet and emails me a digest.</p>
+        <p class="what">I designed the filters and scoring, connected the SAM.gov API, set up the Google Sheet and I run it. Claude wrote the code from my direction.</p>
+        <a class="more-link" href="tracker.html">See what it found</a>
+        <ul class="chips"><li>Claude</li><li>Python</li><li>GitHub Actions</li><li>Google Sheets</li></ul>
+      </article>
+      <article class="proj">
+        <span><span class="tag quiet">Gartner</span></span>
+        <h3>AI prompt library for a research practice</h3>
+        <p>When ChatGPT first arrived and nobody knew what to do with it, and before the company had its own tool, I built a prompt library for my team. Each entry showed a prompt, how to use it, what you'd get back and how it applied to our work.</p>
+        <p class="what">I paired it with adoption guidelines and a shared resource library, so people had one place to start. It was adopted across the 60 to 70 person practice.</p>
+        <ul class="chips"><li>ChatGPT</li><li>Google Drive</li></ul>
+      </article>
+      <article class="proj">
+        <span><span class="tag">HRCI approved</span></span>
+        <h3>Manager enablement e-learning</h3>
+        <p>Self-paced courses for <a class="small" href="https://theprotectedleave.com">The Protected Leave</a>, my consulting practice, approved by HRCI for 3 recertification credit hours. They teach managers what to actually do before, during and after an employee's parental leave.</p>
+        <a class="more-link" href="course.html">See inside the course</a>
+        <ul class="chips"><li>Articulate Rise</li></ul>
+      </article>
+      <article class="proj">
+        <span><span class="tag quiet">Prototype</span></span>
+        <h3>Leave Manager Pro</h3>
+        <p>A leave tracking app for HR leaders to work alongside their people managers, making sure each manager knows what to do during an employee's leave and automating the follow-ups. I built it as a working prototype for a service offering.</p>
+        <ul class="chips"><li>Supabase</li><li>Edge functions</li><li>Resend</li></ul>
+      </article>
+      <article class="proj">
+        <span><span class="tag quiet">Before AI</span></span>
+        <h3>Programs people showed up for</h3>
+        <p>The building instinct came first. At Virginia Tech Applied Research Corporation I created a learning series for researchers new to the Air Force research world. The first event drew 500+ attendees, about 85% of them new to the agency, and it became the center's highest-attended event.</p>
+        <p class="what">I also built a K-12+ STEM pipeline program from scratch that brought in $500K+ in new funding and reached 170 students.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--plum2);color:#f3e6ee}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.foot h2{font-size:clamp(28px,3.2vw,40px);color:#fff}
+.foot p{margin:8px 0 0}
+@media(max-width:700px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <div>
+      <h2>Want something built, or a team that builds?</h2>
+      <p>lindsaynavesanderson@gmail.com</p>
+    </div>
+    <div class="links" style="margin:0"><a href="https://linkedin.com/in/lindsaynavesanderson">Connect on LinkedIn</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

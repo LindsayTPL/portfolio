@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traitors Sleepover Game</title>
+<meta name="claude:search" content="A project page from a personal build portfolio about a one-phone party game based on a reality show about secret traitors, built so the host can play too. Plum header with a phone playing a walkthrough of the game, then why it was built, how one phone runs the game, and screens from setup to the final vote. A case study or project write-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, playful but plain: a maker showing a game she built for friends
+   IDEA a case file pinned behind one card on the portfolio shelf
+   PICTURE a phone in the header playing the real game, from setup to the final vote
+   COLOUR plum header from the portfolio, white body, ink, lime as the one accent
+   TYPE Archivo condensed 800 for titles + Inter for text; LAYOUT header with phone, story, steps, screens */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15111a);--ink:light-dark(#17141c,#f1edf3);--soft:light-dark(#5b5563,#b3abb9);--line:light-dark(#e6e1ea,#2e2735);--card:light-dark(#f7f4f8,#1d1823);--plum:#4a0f35;--plum2:#3a0a29;--lime:#d6f77b;--limeink:#1d2a05}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:80%;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+a{color:inherit}img,video{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--lime);color:var(--limeink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{font-size:14px;padding:5px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--plum);color:#fff}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#f3e6ee;text-decoration:none;font-weight:500;font-size:15px}
+.back:hover{color:#fff;text-decoration:underline}
+.back:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:12px}
+.hero h1{font-size:clamp(42px,5.6vw,68px);margin-top:12px}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);line-height:1.5;margin:18px 0 0;color:#f3e6ee;max-width:32em}
+.phone{justify-self:center;width:min(100%,320px);margin:0}
+.bezel{background:#111;border-radius:36px;padding:12px;box-shadow:0 28px 50px -20px rgba(0,0,0,.6),inset 0 0 0 2px #2b2b2b}
+.bezel video{width:100%;aspect-ratio:580/740;object-fit:cover;border-radius:26px;background:#1c1512}
+.phone figcaption{margin:12px 4px 0;font-size:14px;color:#e0c9d7;text-align:center}
+@media(max-width:820px){.hero .top{grid-template-columns:minmax(0,1fr)}.phone{width:min(100%,280px)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; All projects</a>
+    <div class="top">
+      <div>
+        <span class="tag">Played live</span>
+        <h1>The Traitors: Sleepover Edition</h1>
+        <p class="lede">A one-phone version of the reality show game, built for a friend's birthday sleepover. The phone runs the whole game, so nobody has to sit out to host it.</p>
+      </div>
+      <figure class="phone">
+        <div class="bezel"><video src="traitors/traitors-demo.mp4" poster="traitors/traitors-poster.jpg" autoplay muted loop playsinline aria-label="A test game from setup through roles, night picks, missions and the final vote"></video></div>
+        <figcaption>A full test game, sped up</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<style>
+.story{border-bottom:1px solid var(--line)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.story h2{font-size:clamp(28px,3vw,36px);margin-bottom:12px}
+.story p{margin:0 0 14px;font-size:17px;max-width:36em}
+@media(max-width:820px){.story .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band story">
+  <div class="wrap">
+    <div>
+      <h2>Why I built it</h2>
+      <p>The friend who planned to host only did it because she thought she couldn't play. So I designed it with no host at all.</p>
+    </div>
+    <div>
+      <h2>Made for this group</h2>
+      <p>The guest of honor hates the show's physical challenges, so I swapped them for secret social missions, like getting someone to say "castle" without noticing. Ten of us played it in one evening and loved it.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--card);border-bottom:1px solid var(--line)}
+.how .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px)}
+.how h2{font-size:clamp(28px,3vw,36px)}
+.how .note{margin:12px 0 0;color:var(--soft)}
+.steps{list-style:none;margin:0;padding:0;border-left:3px solid var(--plum);counter-reset:s}
+.steps li{position:relative;padding:0 0 16px 26px;counter-increment:s}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:counter(s);position:absolute;left:-15px;top:0;width:27px;height:27px;border-radius:50%;background:var(--lime);color:var(--limeink);border:3px solid var(--plum);font:700 13px/21px Inter,sans-serif;text-align:center}
+.steps b{display:block;font-size:17px}
+.steps span{color:var(--soft)}
+@media(max-width:820px){.how .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how">
+  <div class="wrap">
+    <div>
+      <h2>How one phone runs the game</h2>
+      <p class="note">Every secret step happens on a private screen. The phone names who should be holding it, and "Not me, go back" keeps the wrong person from seeing anything.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Set up</b><span>Add the players, choose how many Traitors, and turn on undercover missions and morning whispers.</span></li>
+      <li><b>Roles</b><span>The phone goes around the room, and each person privately sees whether they're Faithful or a Traitor.</span></li>
+      <li><b>Night</b><span>Traitors secretly choose who to murder. Faithful players name who they suspect, and the top suspect is announced at breakfast.</span></li>
+      <li><b>Missions</b><span>Everyone gets a secret social task. Pull it off unnoticed and you earn a shield against tonight's murder. Spot someone's mission and you can bust it.</span></li>
+      <li><b>Roundtable</b><span>Everyone votes in private, then each voter stands and reveals their vote one at a time, like the show.</span></li>
+      <li><b>Game over</b><span>The phone reveals every role and offers a rematch with the same players.</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.gal .head{margin-bottom:24px}
+.gal h2{font-size:clamp(30px,3.4vw,40px)}
+.gal .head p{margin:8px 0 0;color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.shots figure{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#1c1512}
+.shots figcaption{padding:12px 16px;background:var(--bg);color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+@media(max-width:900px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.shots{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band gal">
+  <div class="wrap">
+    <div class="head">
+      <h2>On the screen</h2>
+      <p>From a test game with sample players.</p>
+    </div>
+    <div class="shots">
+      <figure><img src="traitors/traitors-role.jpg" alt="Role reveal screen: Bill, you are a Traitor" width="600" height="400" loading="lazy"><figcaption>A private role reveal</figcaption></figure>
+      <figure><img src="traitors/traitors-suspect.jpg" alt="Night screen asking a player who they suspect" width="600" height="400" loading="lazy"><figcaption>Night: who do you suspect?</figcaption></figure>
+      <figure><img src="traitors/traitors-mission.jpg" alt="An undercover mission: ask three people the same question without anyone noticing the pattern" width="600" height="400" loading="lazy"><figcaption>An undercover mission</figcaption></figure>
+      <figure><img src="traitors/traitors-vote.jpg" alt="Roundtable vote reveal with a running tally" width="600" height="400" loading="lazy"><figcaption>Votes revealed one at a time</figcaption></figure>
+      <figure><img src="traitors/traitors-win.jpg" alt="Game over screen showing every player's role" width="600" height="400" loading="lazy"><figcaption>Game over, roles revealed</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.stack{border-top:1px solid var(--line)}
+.stack .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(18px,3vw,40px);align-items:start}
+.stack h2{font-size:clamp(28px,3vw,36px)}
+@media(max-width:820px){.stack .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band stack">
+  <div class="wrap">
+    <h2>Built with</h2>
+    <ul class="chips"><li>Claude</li><li>Netlify</li></ul>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--plum2);color:#f3e6ee}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.foot h2{font-size:clamp(28px,3.2vw,40px);color:#fff}
+.foot p{margin:8px 0 0}
+.foot .links{display:flex;flex-wrap:wrap;gap:10px}
+.foot .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;font-weight:500;font-size:15px}
+.foot .links a:first-child{background:var(--lime);color:var(--limeink);border-color:var(--lime)}
+.foot .links a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(max-width:700px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <div>
+      <h2>Want to talk about a role or a project?</h2>
+      <p>lindsaynavesanderson@gmail.com</p>
+    </div>
+    <div class="links"><a href="https://linkedin.com/in/lindsaynavesanderson">Connect on LinkedIn</a><a href="index.html">See more projects</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
