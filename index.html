@@ -260,6 +260,24 @@ img,video{max-width:100%;display:block}
 </section>
 
 <style>
+.track{border-top:1px solid var(--line)}
+.track .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.track h2{font-size:clamp(28px,3vw,36px)}
+.track p{margin:8px 0 0;color:var(--soft);font-size:17px;max-width:40em}
+.track .go{justify-self:start}
+@media(max-width:700px){.track .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band track">
+  <div class="wrap">
+    <div>
+      <h2>Track record</h2>
+      <p>Eight years of performance reviews and 360 feedback, the strength that held every year and the things I worked on.</p>
+    </div>
+    <a class="go" href="track-record.html">See the timeline</a>
+  </div>
+</section>
+
+<style>
 .foot{background:var(--plum2);color:#f3e6ee}
 .foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
 .foot h2{font-size:clamp(28px,3.2vw,40px);color:#fff}

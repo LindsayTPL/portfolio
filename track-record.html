@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track Record</title>
+<meta name="claude:search" content="A page from a personal portfolio that walks through eight years of performance reviews and 360 feedback as a timeline, with word-for-word quotes, expandable notes on what was being worked on, and two growth stories told with their setbacks. A career timeline or track record page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, honest: a manager showing her own record, the good and the unfinished
+   IDEA a personnel file turned into a timeline, each year a page pinned to a spine
+   PICTURE the spine itself: eight years, two employers, one thread of quotes down the middle
+   COLOUR plum header from the portfolio, white body, ink, lime as the one accent
+   TYPE Archivo condensed 800 for titles + Inter for text; LAYOUT header, the constant, timeline, two growth stories */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15111a);--ink:light-dark(#17141c,#f1edf3);--soft:light-dark(#5b5563,#b3abb9);--line:light-dark(#e6e1ea,#2e2735);--card:light-dark(#f7f4f8,#1d1823);--plum:#4a0f35;--plum2:#3a0a29;--lime:#d6f77b;--limeink:#1d2a05;--accent:light-dark(#4a0f35,#d6f77b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:80%;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--lime);color:var(--limeink)}
+blockquote{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--plum);color:#fff}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#f3e6ee;text-decoration:none;font-weight:500;font-size:15px}
+.back:hover{color:#fff;text-decoration:underline}
+.back:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.hero h1{font-size:clamp(44px,6vw,72px);margin-top:16px}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);line-height:1.5;margin:18px 0 0;color:#f3e6ee;max-width:36em}
+.span{display:grid;grid-template-columns:4fr 4fr;gap:8px;margin-top:32px;max-width:760px}
+.span div{border-top:4px solid var(--lime);padding-top:10px}
+.span div:last-child{border-top-color:rgba(255,255,255,.45)}
+.span b{display:block;font:800 22px/1.1 Archivo,"Arial Narrow",sans-serif;font-stretch:80%}
+.span span{font-size:14px;color:#e0c9d7}
+.note{margin:22px 0 0;font-size:14px;color:#e0c9d7}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; All projects</a>
+    <h1>Track record</h1>
+    <p class="lede">Eight years of performance reviews and 360 feedback from two employers: the strength that showed up every year, and the things I worked on.</p>
+    <div class="span" aria-label="Two employers">
+      <div><b>VT-ARC</b><span>FY18 to FY21 · lead analyst to program manager</span></div>
+      <div><b>Gartner</b><span>2022 to 2025 · Director, Team Manager</span></div>
+    </div>
+    <p class="note">Every quote is word for word from my reviews and 360 feedback. People are named by role only.</p>
+  </div>
+</header>
+
+<style>
+.constant{background:var(--card);border-bottom:1px solid var(--line)}
+.constant h2{font-size:clamp(28px,3.2vw,38px)}
+.constant .sub{margin:8px 0 24px;color:var(--soft);font-size:17px;max-width:40em}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.q{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.q blockquote{font-size:18px;line-height:1.45;font-weight:500}
+.q blockquote::before{content:"\201C";display:block;font:800 44px/0.6 Archivo,serif;color:var(--accent);margin-bottom:8px}
+.q cite{font-style:normal;font-size:14px;color:var(--soft);margin-top:auto}
+@media(max-width:900px){.strip{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band constant">
+  <div class="wrap">
+    <h2>The constant: developing people</h2>
+    <p class="sub">Different employers, different managers, the same strength every year.</p>
+    <div class="strip">
+      <figure class="q" style="margin:0"><blockquote>Each of them has independently communicated to me how much they look up to her as their role model.</blockquote><cite>Manager · VT-ARC · FY21 review</cite></figure>
+      <figure class="q" style="margin:0"><blockquote>[Lindsay] acts as a lighthouse that shows the way (and helps them learn for themselves) rather than a lifeboat that actively saves people</blockquote><cite>Direct report · Gartner · 2023 360 feedback</cite></figure>
+      <figure class="q" style="margin:0"><blockquote>Lindsay advocates effectively for her team to receive the right opportunities to grow their career, and creates a positive climate where direct reports feel celebrated and supported.</blockquote><cite>Manager · Gartner · 2025 midyear review</cite></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl h2{font-size:clamp(30px,3.4vw,40px);margin-bottom:28px}
+.co{font:800 15px/1 Inter,sans-serif;letter-spacing:.02em;color:var(--soft);margin:30px 0 14px 64px}
+.co:first-of-type{margin-top:0}
+.yrs{list-style:none;margin:0;padding:0;position:relative}
+.yrs::before{content:"";position:absolute;left:23px;top:8px;bottom:8px;width:3px;background:var(--line)}
+.yr{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding-bottom:22px}
+.dot{width:48px;height:48px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font:800 14px/1 Archivo,sans-serif;font-stretch:80%;position:relative;z-index:1}
+.yr.gart .dot{background:var(--bg);color:var(--accent);border:3px solid var(--accent)}
+.card{border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.2vw,24px)}
+.card h3{font-size:22px}
+.card .role{margin:2px 0 12px;color:var(--soft);font-size:15px}
+.card blockquote{font-size:17px;line-height:1.5;border-left:3px solid var(--lime);padding-left:14px}
+.card cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin:8px 0 0 17px}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center;gap:8px;list-style:none;color:var(--accent)}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid currentColor;font-size:15px;line-height:1}
+details[open] summary::before{content:"\2212"}
+summary:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:6px}
+details p{margin:6px 0 10px;font-size:15px}
+details p q{font-style:italic}
+details .src{color:var(--soft);font-size:13px;margin-top:-4px}
+.win{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--lime);color:var(--limeink);margin-left:6px;vertical-align:2px}
+@media(max-width:560px){.yr{grid-template-columns:40px minmax(0,1fr);gap:12px}.dot{width:40px;height:40px;font-size:12px}.yrs::before{left:19px}.co{margin-left:52px}}
+</style>
+<section class="band tl">
+  <div class="wrap">
+    <h2>Year by year</h2>
+
+    <p class="co">VT-ARC</p>
+    <ol class="yrs">
+      <li class="yr">
+        <div class="dot">FY18</div>
+        <article class="card">
+          <h3>A clear starting point</h3>
+          <p class="role">Lead Analyst</p>
+          <blockquote>I believe Lindsay has potential to become a highly effective innovator at VT-ARC.</blockquote>
+          <cite>Manager · FY18 review</cite>
+          <details>
+            <summary>What I was working on</summary>
+            <p>My manager named communication as my limiter: <q>far too often information must be elicited or discussions initiated to adequately capture the knowledge she holds.</q></p>
+            <p class="src">Manager · FY18 review</p>
+            <p>The development goal I set for myself that year: <q>Become more comfortable asserting myself and sharing my ideas with VT-ARC staff</q></p>
+          </details>
+        </article>
+      </li>
+      <li class="yr">
+        <div class="dot">FY19</div>
+        <article class="card">
+          <h3>The communication gap starts closing</h3>
+          <p class="role">Lead Analyst · passed the PMP exam</p>
+          <blockquote>Lindsay has made great strides in becoming more assertive and getting her ideas communicated out to her audience.</blockquote>
+          <cite>Manager · FY19 review</cite>
+          <details>
+            <summary>What changed</summary>
+            <p>Every competency moved up to Highly Effective. My manager also wrote that I was <q>only one of a few employees I’ve supervised that set her goals and consistently worked on achieving them.</q></p>
+            <p class="src">Manager · FY19 review</p>
+          </details>
+        </article>
+      </li>
+      <li class="yr">
+        <div class="dot">FY20</div>
+        <article class="card">
+          <h3>Promoted to program manager <span class="win">Promotion</span></h3>
+          <p class="role">Program Manager and Principal Investigator</p>
+          <blockquote>Arguably, no other employee at VT-ARC has demonstrated the level of growth that she achieved this past year.</blockquote>
+          <cite>Manager · FY20 review</cite>
+          <details>
+            <summary>What changed, and what came next</summary>
+            <p>Communication, the limiter from two years earlier, was rated above my grade level. The next stretch my manager named: <q>she will need to develop an organizational approach to leadership</q></p>
+            <p class="src">Manager · FY20 review</p>
+          </details>
+        </article>
+      </li>
+      <li class="yr">
+        <div class="dot">FY21</div>
+        <article class="card">
+          <h3>Leading the team I used to be part of</h3>
+          <p class="role">Program Manager and Principal Investigator · BRICC program</p>
+          <blockquote>AFOSR employees, PIA partners, and stakeholders have directly asked to work with Lindsay because of her combination of active listening and cogent communication.</blockquote>
+          <cite>Manager · FY21 review</cite>
+          <details>
+            <summary>What I was working on</summary>
+            <p>The year's results included that I <q>maintained 100% retention of the BRICC team.</q> The flag was the opposite of my old one: <q>Lindsay is so independent that she often carries a heavy load by herself.</q></p>
+            <p class="src">Manager · FY21 review</p>
+          </details>
+        </article>
+      </li>
+    </ol>
+
+    <p class="co">Gartner</p>
+    <ol class="yrs">
+      <li class="yr gart">
+        <div class="dot">2022</div>
+        <article class="card">
+          <h3>A new field, a new team</h3>
+          <p class="role">Director, Team Manager</p>
+          <blockquote>Lindsay is an effective coach and developer of talent</blockquote>
+          <cite>Manager · 2022 review</cite>
+          <details>
+            <summary>What I was working on</summary>
+            <p>My manager wrote: <q>She is self-aware of her strengths and development opportunities, and runs to feedback from her stakeholders and available tools and support to help her close self-identified gaps (e.g., Toastmasters)</q></p>
+            <p class="src">Manager · 2022 review</p>
+            <p>In my own self-assessment, I wrote that I was still learning <q>deciding when to move forward (what good enough means) in the research process.</q></p>
+          </details>
+        </article>
+      </li>
+      <li class="yr gart">
+        <div class="dot">2023</div>
+        <article class="card">
+          <h3>Coaching that shows in the work</h3>
+          <p class="role">Director, Team Manager</p>
+          <blockquote>Lindsay’s team hugely appreciates the time and attention she devotes to their career development</blockquote>
+          <cite>Manager · 2023 review</cite>
+        </article>
+      </li>
+      <li class="yr gart">
+        <div class="dot">2024</div>
+        <article class="card">
+          <h3>A team that trusts the feedback</h3>
+          <p class="role">Director, Team Manager</p>
+          <blockquote>Lindsay’s team uniformly enjoys working with her and appreciates the encouraging, open and honest environment she creates within the team.</blockquote>
+          <cite>Manager · 2024 review</cite>
+          <details>
+            <summary>What I was working on</summary>
+            <p>My team called my feedback <q>thoughtful, clear and actionable</q> in their 360s. My development area for the next year: <q>Sharpen focus on bringing up underperformers in 2025 while continuing to support the very strong performers in your team in their career development.</q></p>
+            <p class="src">Manager · 2024 review</p>
+          </details>
+        </article>
+      </li>
+      <li class="yr gart">
+        <div class="dot">2025</div>
+        <article class="card">
+          <h3>Bringing up slower developers <span class="win">Turnaround</span></h3>
+          <p class="role">Director, Team Manager · midyear review</p>
+          <blockquote>Lindsay quickly identifies needs for changes in direction and works with research leaders to correct/get her direct reports the opportunities they need and communicates them with her direct reports to provide an actionable path forward</blockquote>
+          <cite>Research partner · 2025 midyear feedback</cite>
+          <details>
+            <summary>What changed</summary>
+            <p>I worked one-on-one with the slower developers on my team, with more check-ins, interim deadlines and milestone-driven plans. For one associate, I partnered with their research leader to reshape their work into more tightly scoped projects. Their quarterly output went up 100 to 200%:</p>
+            <p><q>As a result, [the associate] has been able to boost [their] output to roughly 2 to 3 pieces in Q2 versus just 1 in Q1</q></p>
+            <p class="src">Research partner · 2025 midyear feedback</p>
+          </details>
+        </article>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.arcs{background:var(--card);border-top:1px solid var(--line)}
+.arcs h2{font-size:clamp(30px,3.4vw,40px);margin-bottom:24px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.arc{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,2.4vw,28px)}
+.arc h3{font-size:26px;margin-bottom:6px}
+.arc .status{margin:0 0 16px;font-size:14px;font-weight:600;color:var(--soft)}
+.steps{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.steps li{position:relative;padding:0 0 14px 20px}
+.steps li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--plum)}
+:root[data-theme=dark] .steps li::before{border-color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .steps li::before{border-color:var(--lime)}}
+.steps b{display:block;font-size:15px}
+.steps span{font-size:15px;color:var(--soft)}
+.mine{margin-top:6px;background:var(--plum);color:#fff;border-radius:14px;padding:18px 20px}
+.mine b{display:block;font-size:13px;color:var(--lime);margin-bottom:6px}
+.mine p{margin:0;font-size:16px;line-height:1.5}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band arcs">
+  <div class="wrap">
+    <h2>Two things I worked on</h2>
+    <div class="two">
+      <article class="arc">
+        <h3>Speaking up</h3>
+        <p class="status">Named as my limiter in FY18. Rated above my grade by FY20.</p>
+        <ol class="steps">
+          <li><b>FY18</b><span>My manager named it as my limiter, and I made it my own development goal.</span></li>
+          <li><b>FY19</b><span>"Great strides in becoming more assertive."</span></li>
+          <li><b>FY20</b><span>Communication rated above my grade level, and I was promoted to program manager.</span></li>
+          <li><b>FY21</b><span>Partners asking to work with me by name for my "active listening and cogent communication."</span></li>
+          <li><b>2022</b><span>New company, new forums. I kept working on it, including through Toastmasters.</span></li>
+        </ol>
+      </article>
+      <article class="arc">
+        <h3>Bringing up underperformers</h3>
+        <p class="status">Named in 2024. Delivered in 2025.</p>
+        <ol class="steps">
+          <li><b>2024</b><span>My development area: bring up the slower developers while still pushing the strongest ones.</span></li>
+          <li><b>What I did</b><span>Worked one-on-one with each slower developer: more check-ins, interim deadlines, large deliverables broken into milestone-driven steps, and focused coaching plans. I also partnered with research leaders to reshape the work itself into more tightly scoped projects.</span></li>
+          <li><b>2025</b><span>One associate's quarterly research output went up 100 to 200%, from one piece in Q1 to two to three per quarter, according to their research partner.</span></li>
+        </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--plum2);color:#f3e6ee}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.foot h2{font-size:clamp(28px,3.2vw,40px);color:#fff}
+.foot p{margin:8px 0 0}
+.foot .links{display:flex;flex-wrap:wrap;gap:10px}
+.foot .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;font-weight:500;font-size:15px}
+.foot .links a:first-child{background:var(--lime);color:var(--limeink);border-color:var(--lime)}
+.foot .links a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(max-width:700px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <div>
+      <h2>Want to talk about a role or a project?</h2>
+      <p>lindsaynavesanderson@gmail.com</p>
+    </div>
+    <div class="links"><a href="https://linkedin.com/in/lindsaynavesanderson">Connect on LinkedIn</a><a href="index.html">See my builds</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
