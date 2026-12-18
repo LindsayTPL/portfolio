@@ -65,7 +65,15 @@ blockquote{margin:0}
 .q blockquote{font-size:18px;line-height:1.45;font-weight:500}
 .q blockquote::before{content:"\201C";display:block;font:800 44px/0.6 Archivo,serif;color:var(--accent);margin-bottom:8px}
 .q cite{font-style:normal;font-size:14px;color:var(--soft);margin-top:auto}
-@media(max-width:900px){.strip{grid-template-columns:minmax(0,1fr)}}
+.result{margin-top:16px;background:var(--plum);color:#fff;border-radius:16px;padding:clamp(20px,2.4vw,28px)}
+.result h3{font-size:24px}
+.result .lab{display:block;font-size:13px;font-weight:600;color:var(--lime);margin-bottom:8px}
+.rsteps{display:grid;grid-template-columns:1fr 2fr 1.4fr;gap:20px;margin-top:16px}
+.rsteps div{border-top:3px solid rgba(255,255,255,.35);padding-top:10px;font-size:15px;line-height:1.5;color:#f3e6ee}
+.rsteps div:last-child{border-top-color:var(--lime)}
+.rsteps b{display:block;color:#fff;font-size:15px;margin-bottom:4px}
+.rsteps .big{display:block;font:800 34px/1 Archivo,"Arial Narrow",sans-serif;font-stretch:80%;color:var(--lime);margin-bottom:6px}
+@media(max-width:900px){.strip{grid-template-columns:minmax(0,1fr)}.rsteps{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band constant">
   <div class="wrap">
@@ -75,6 +83,15 @@ blockquote{margin:0}
       <figure class="q" style="margin:0"><blockquote>Each of them has independently communicated to me how much they look up to her as their role model.</blockquote><cite>Manager · VT-ARC · FY21 review</cite></figure>
       <figure class="q" style="margin:0"><blockquote>[Lindsay] acts as a lighthouse that shows the way (and helps them learn for themselves) rather than a lifeboat that actively saves people</blockquote><cite>Direct report · Gartner · 2023 360 feedback</cite></figure>
       <figure class="q" style="margin:0"><blockquote>Lindsay advocates effectively for her team to receive the right opportunities to grow their career, and creates a positive climate where direct reports feel celebrated and supported.</blockquote><cite>Manager · Gartner · 2025 midyear review</cite></figure>
+    </div>
+    <div class="result">
+      <span class="lab">The result I can measure</span>
+      <h3>Bringing up underperformers</h3>
+      <div class="rsteps">
+        <div><b>2024</b>My development area: bring up the slower developers while still pushing the strongest ones.</div>
+        <div><b>What I did</b>Worked one-on-one with each slower developer: more check-ins, interim deadlines, large deliverables broken into milestone-driven steps, and focused coaching plans. I also partnered with research leaders to reshape the work itself into more tightly scoped projects.</div>
+        <div><span class="big">100 to 200%</span>One associate's quarterly research output in 2025, from one piece in Q1 to two to three per quarter, according to their research partner.</div>
+      </div>
     </div>
   </div>
 </section>
@@ -264,12 +281,14 @@ details .src{color:var(--soft);font-size:13px;margin-top:-4px}
         </ol>
       </article>
       <article class="arc">
-        <h3>Bringing up underperformers</h3>
-        <p class="status">Named in 2024. Delivered in 2025.</p>
+        <h3>Not carrying it alone</h3>
+        <p class="status">Flagged in FY21. Called out as a strength by 2024.</p>
         <ol class="steps">
-          <li><b>2024</b><span>My development area: bring up the slower developers while still pushing the strongest ones.</span></li>
-          <li><b>What I did</b><span>Worked one-on-one with each slower developer: more check-ins, interim deadlines, large deliverables broken into milestone-driven steps, and focused coaching plans. I also partnered with research leaders to reshape the work itself into more tightly scoped projects.</span></li>
-          <li><b>2025</b><span>One associate's quarterly research output went up 100 to 200%, from one piece in Q1 to two to three per quarter, according to their research partner.</span></li>
+          <li><b>FY21</b><span>My manager wrote that I was "so independent that she often carries a heavy load by herself" and asked me to bring issues to him so we could solve them together.</span></li>
+          <li><b>FY21</b><span>I "sought counsel" and "strengthened her delegation skills," and built a plug-and-play project workflow so team members could own projects themselves.</span></li>
+          <li><b>2022</b><span>My 360 feedback called out that I run to feedback, pressure testing my thinking with others instead of working it out alone.</span></li>
+          <li><b>2023</b><span>Collaboration across the practice was still on my development list.</span></li>
+          <li><b>2024</b><span>"Productive, collaborative relationships" with research leaders, and a "direct and transparent approach to addressing shared challenges with them."</span></li>
         </ol>
       </article>
     </div>
